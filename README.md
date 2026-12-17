@@ -1,26 +1,32 @@
 # Hi, I'm Meagan! 👋
 
-I'm a Diploma in Computer Science student at TAR UMT.
+🎓 Diploma in Computer Science Student at TAR UMT
 
-### About Me
-- 🎓 Currently pursuing a Diploma in Computer Science.
-- 💻 Interested in software development and technology.
-- 🌱 Learning web and mobile application development.
-- 📚 Working on academic projects involving programming, databases and application development.
+I'm interested in software development, application development and technology. I enjoy learning new technologies and applying my knowledge through academic projects.
 
-### Technologies I've Used
-- Java
-- C++
-- Python
-- JavaScript
-- HTML & CSS
-- Kotlin
-- MySQL
-- Firebase
+## 👩‍💻 About Me
+- Currently pursuing a Diploma in Computer Science.
+- Interested in Web Development and Mobile Application Development.
+- Learning programming, database management and software development.
+- Always willing to learn and explore new technologies.
 
-### Tools
+## 🛠️ Technologies I've Used
+- **Programming:** Java, C++, Python, JavaScript, Kotlin
+- **Web Development:** HTML, CSS
+- **Database:** MySQL, Firebase Firestore
+- **Mobile Development:** Android Studio, Jetpack Compose
+- **UI/UX Design:** Figma
+
+## 🔧 Tools
 - Visual Studio Code
 - Android Studio
 - Figma
+- GitHub
 
+## 📂 Academic Projects
+- Lucky Cafe – Cafe Management System
+- FoodSaver – Mobile Application
+- Campus Navigation System – Java
+- Sudoku Game – Python
+- Car Rental Management System
 
