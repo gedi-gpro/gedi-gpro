@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Meagan! 👋
 
-<!--
-**gedi-gpro/gedi-gpro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Diploma in Computer Science student at TAR UMT.
 
-Here are some ideas to get you started:
+### About Me
+- 🎓 Currently pursuing a Diploma in Computer Science.
+- 💻 Interested in software development and technology.
+- 🌱 Learning web and mobile application development.
+- 📚 Working on academic projects involving programming, databases and application development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies I've Used
+- Java
+- C++
+- Python
+- JavaScript
+- HTML & CSS
+- Kotlin
+- MySQL
+- Firebase
+
+### Tools
+- Visual Studio Code
+- Android Studio
+- Figma
+
+
